@@ -1,2 +1,2 @@
-* Kernel
+* Besuchte Kernel
 https://www.kaggle.com/allunia/shaking-earth
