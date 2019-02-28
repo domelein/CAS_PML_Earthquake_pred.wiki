@@ -3,7 +3,7 @@ Für diese Projektarbeit wir in Sprints
 # Zeitplan
 ## Sprint 1 – Domain and Data understanding
 Allgemeines: Notizen zu Discoveries, Know-how aufbau dokumentiert jeder auf eigene Wiki page. Bei Sprint Review wird entschieden, was dokumentiert und/oder weiterverfolgt wird
--	Siray Youtube Video
+-	Siraj Youtube Video
 -	Kaggle documentation: Forum, Aufgabenstellungs usw.  beide
 -	Discovery Kernels: was gibt es für Verfahren in Bezug auf Datenanalyse? Feature Engineering?
 -	Einarbeitung Umgang Zeitreihen/ML
