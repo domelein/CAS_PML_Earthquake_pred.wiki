@@ -14,7 +14,7 @@ Allgemeines: Notizen zu Discoveries, Know-how aufbau dokumentiert jeder auf eige
 -	Discovery : Sacret von Python  Domenico
 Review Mo 4.3.
 
-# Sprint 2 – Datenanlyse / Feature Engineering 5.3. – 11.3.
+## Sprint 2 – Datenanlyse / Feature Engineering 5.3. – 11.3.
 -	Dokumentation Domänenwissen Erdbeben & Versuchsaufbau und Datenerzeugung
 -	Datenanalyse: Autokorrelation, statistische Grundlagen, Verteilungen, Kurtosis
 -	Empfohlene Verfahren von Max: Dickey Fuller & Durbin-Watson anschauen
