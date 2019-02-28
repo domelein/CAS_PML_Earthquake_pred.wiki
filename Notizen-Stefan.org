@@ -1,2 +1,2 @@
-*Kernel Link *
+* Kernel
 https://www.kaggle.com/allunia/shaking-earth
